@@ -28,4 +28,4 @@ O modelo **BERTimbau** apresentou o melhor desempenho, superando as abordagens t
 * **Ambiente:** Google Colab (GPU T4).
 
 ---
-**Autores:** Adriano Dias, Davi Barros, Pedro Caio e Rhonnye Wendell.
+**Autores:** Adriano Dias, Pedro Caio e Yan Fabber.
